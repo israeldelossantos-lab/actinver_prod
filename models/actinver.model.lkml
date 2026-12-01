@@ -1,6 +1,7 @@
 connection: "demos_bigquery"
 include: "/views/**/*.view.lkml"
 include: "/dashboards/**/*.dashboard.lookml"
+include: "/agents/**/*.agent.lkml"
 
 # ----------------------------------------------------
 # CONFIGURACIÓN GLOBAL: DATAGROUP Y CONTROL DE ACCESO (CLS)
